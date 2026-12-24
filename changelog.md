@@ -2,7 +2,7 @@
 
 ## Versiones
 
-### Versión 1.2.0 - Diciembre 2026
+### Versión 1.1.0 - Diciembre 2026
 - Backend nativo Wayland con `wlr-layer-shell` (overlay a pantalla completa en
   la capa overlay, foco de teclado exclusivo y buffers `wl_shm` ARGB).
 - El backend X11 queda como respaldo (con captura de teclado y puntero).

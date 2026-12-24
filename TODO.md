@@ -1,6 +1,6 @@
 # TODO y estado de x4
 
-Estado tras la versión 1.2.0. La mayor parte de los errores detectados en el
+Estado tras la versión 1.1.0. La mayor parte de los errores detectados en el
 análisis inicial ya están corregidos; al final quedan las tareas pendientes y
 limitaciones conocidas.
 

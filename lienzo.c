@@ -184,9 +184,9 @@ static void dibujarNumero(uint32_t *buffer, int ancho, int alto,
   if (anchoDigito < 3) {
     anchoDigito = 3;
   }
-  int hueco = altoTexto / 8;
-  if (hueco < 2) {
-    hueco = 2;
+  int hueco = altoTexto / 4;
+  if (hueco < 3) {
+    hueco = 3;
   }
   /* Se dibuja con la línea base en (x0, y0), como XDrawString. */
   int x = f->x0;

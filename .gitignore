@@ -1,0 +1,6 @@
+# Binario generado por compile.sh
+/x4
+
+# Objetos y ejecutables de pruebas
+*.o
+*.out
